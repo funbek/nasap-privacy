@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>NASap — политика конфиденциальности / Privacy Policy</title>
+<style>
+  :root {
+    --bg: #fbfaff; --text: #1d1b26; --muted: #5d5a6b; --accent: #6a4fd8;
+    --card: #ffffff; --line: #e6e2f3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121018; --text: #ecebf3; --muted: #a9a5b8; --accent: #a993ff;
+      --card: #1b1824; --line: #2d2939;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { display: flex; gap: 16px; font-size: 15px; margin-bottom: 8px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.25; margin: 24px 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 8px; }
+  h3 { font-size: 16px; margin: 18px 0 6px; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  .summary {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 4px 18px; margin: 16px 0;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 8px; }
+  code { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<nav><a href="#ru">Русский</a><a href="#en">English</a></nav>
+
+<!-- ============================ RU ============================ -->
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности NASap</h1>
+<p class="date">Действует с 4 декабря 2026 г.</p>
+
+<div class="summary">
+<p><b>Коротко</b></p>
+<ul>
+  <li>Разработчик не получает ваших данных. У приложения нет своих серверов и аккаунтов, нет рекламы, аналитики и отслеживания.</li>
+  <li>Фото, видео и всё, что создаёт приложение, хранится только на вашем iPhone и на вашем NAS.</li>
+  <li>Пароль от NAS хранится в связке ключей iPhone и отправляется только на ваш NAS.</li>
+</ul>
+</div>
+
+<h2>1. Кто мы</h2>
+<p>NASap (далее — «приложение») копирует фото и видео с iPhone на ваш домашний сетевой накопитель (NAS) по протоколу WebDAV.
+Разработчик: Денис Радченко (Denis Radchenko). Связь: <a href="mailto:denisfunbek@gmail.com">denisfunbek@gmail.com</a>.</p>
+
+<h2>2. Какие данные обрабатывает приложение и где они хранятся</h2>
+<h3>На вашем iPhone</h3>
+<ul>
+  <li><b>Медиатека</b> — только с вашего разрешения. Приложение читает фото и видео, чтобы загрузить их на NAS, и сохраняет файлы с NAS в медиатеку. Снимки с iPhone удаляются только по вашей команде и после подтверждения iOS.</li>
+  <li><b>Подключение к NAS</b>: адрес, имя пользователя и настройки хранятся в настройках приложения. Пароль хранится в связке ключей iOS с доступом «только на этом устройстве», поэтому он не переносится на другие устройства.</li>
+  <li><b>Служебные данные</b>: журнал загрузок (какой снимок в какой файл на NAS загружен), журнал действий, кэш уменьшенных копий.</li>
+  <li><b>Автоальбомы</b>: приложение разбирает снимки на самом iPhone средствами iOS (Vision): метки содержимого, оценка кадра, текст на снимке, лица. Для лиц хранятся числовые признаки, чтобы группировать похожие лица. Эти данные никуда не отправляются.</li>
+</ul>
+<h3>На вашем NAS</h3>
+<p>Загруженные фото и видео, а также служебная папка <code>.nasap</code> в выбранной вами папке. В ней лежат альбомы, корзина (файлы хранятся 30 дней), уменьшенные копии и настройки автоальбомов, включая имена людей, которые вы сами указали, и отметки, на каких снимках они есть.
+NAS принадлежит вам и находится под вашим управлением. Разработчик доступа к нему не имеет.</p>
+
+<h2>3. Что передаётся по сети</h2>
+<ul>
+  <li><b>На ваш NAS</b> — по адресу, который вы ввели. Вне домашней сети приложение подключается только по HTTPS. HTTP разрешён только для адресов локальной сети.</li>
+  <li><b>Поиск NAS в домашней сети</b> — по запросу, через Bonjour и проверку найденных устройств. Данные не покидают вашу сеть.</li>
+  <li><b>Службы Apple</b>:
+    <ul>
+      <li>координаты, сохранённые в снимке, передаются в службу геокодирования Apple, чтобы показать название города или места;</li>
+      <li>карта Apple Maps загружается, когда вы открываете место съёмки;</li>
+      <li>если снимок хранится в iCloud Фото, iOS загружает оригинал из iCloud.</li>
+    </ul>
+    Эти данные обрабатывает Apple по своей <a href="https://www.apple.com/legal/privacy/">политике конфиденциальности</a>. Разработчику они не передаются.</li>
+  <li><b>Отчёты о сбоях</b> — только если вы разрешили в настройках iOS делиться аналитикой с разработчиками. Их собирает Apple, и они не содержат ваших фото.</li>
+  <li><b>Уведомления</b> создаются на самом iPhone, без серверов push.</li>
+  <li><b>Демо-режим</b> работает целиком внутри приложения и не использует сеть.</li>
+</ul>
+
+<h2>4. Чего приложение не делает</h2>
+<ul>
+  <li>Не передаёт ваши данные разработчику или третьим лицам и не продаёт их.</li>
+  <li>Не показывает рекламу, не использует аналитику и сторонние SDK, не отслеживает вас в других приложениях и на сайтах.</li>
+  <li>Не определяет, где находится ваш iPhone. Используются только координаты, уже записанные в снимках.</li>
+</ul>
+
+<h2>5. Хранение и удаление</h2>
+<ul>
+  <li>«Настройки → Выйти» удаляет пароль из связки ключей. При удалении приложения iOS удаляет его данные с iPhone. Запись в связке ключей iOS может сохранить, поэтому перед удалением приложения нажмите «Выйти».</li>
+  <li>Файлы на NAS удаляете вы сами: в приложении (через корзину) или средствами NAS. При удалении приложения они остаются на NAS.</li>
+</ul>
+
+<h2>6. Ваши права</h2>
+<p>Разработчик не получает доступа к вашим фото, видео, учётным данным и другим сведениям. Поэтому он не обрабатывает ваши персональные данные, в том числе в смысле Федерального закона № 152-ФЗ «О персональных данных» и Общего регламента ЕС по защите данных (GDPR).
+Все данные находятся под вашим контролем, и их можно удалить способами из раздела 5. Если у вас есть вопросы, напишите на адрес из раздела 1.</p>
+<p>Если вы указываете в автоальбомах имена других людей, эти сведения хранятся только на вашем iPhone и вашем NAS.</p>
+
+<h2>7. Дети</h2>
+<p>Приложение не предназначено специально для детей и не собирает сведений о них.</p>
+
+<h2>8. Изменения политики</h2>
+<p>Новая редакция публикуется на этой странице с новой датой. Если изменения существенные, о них будет сказано в описании обновления в App Store.</p>
+
+<p class="date">NASap не связано с производителями NAS. Названия устройств и брендов принадлежат их владельцам.</p>
+</section>
+
+<hr>
+
+<!-- ============================ EN ============================ -->
+<section id="en" lang="en">
+<h1>NASap Privacy Policy</h1>
+<p class="date">Effective December 4, 2026</p>
+
+<div class="summary">
+<p><b>In short</b></p>
+<ul>
+  <li>The developer receives none of your data. The app has no servers or accounts of its own, and no ads, analytics or tracking.</li>
+  <li>Photos, videos and everything the app creates stay only on your iPhone and on your own NAS.</li>
+  <li>Your NAS password is kept in the iPhone Keychain and is sent only to your NAS.</li>
+</ul>
+</div>
+
+<h2>1. Who we are</h2>
+<p>NASap (“the app”) backs up photos and videos from iPhone to your home network storage (NAS) over WebDAV.
+Developer: Denis Radchenko. Contact: <a href="mailto:denisfunbek@gmail.com">denisfunbek@gmail.com</a>.</p>
+
+<h2>2. What data the app handles and where it is stored</h2>
+<h3>On your iPhone</h3>
+<ul>
+  <li><b>Photo library</b>, only with your permission. The app reads photos and videos to copy them to the NAS, and saves files from the NAS to the library. Photos are deleted from iPhone only when you ask and after iOS confirms it with you.</li>
+  <li><b>NAS connection</b>: the address, user name and settings are kept in the app settings. The password is kept in the iOS Keychain with “this device only” access, so it is not transferred to other devices.</li>
+  <li><b>Service data</b>: an upload journal (which photo was saved to which NAS file), an activity log, and a thumbnail cache.</li>
+  <li><b>Smart albums</b>: the app analyzes photos on the iPhone itself with iOS (Vision): content labels, a quality score, text in the photo, and faces. For faces it keeps numeric features so it can group similar faces. This data is never sent anywhere.</li>
+</ul>
+<h3>On your NAS</h3>
+<p>Your uploaded photos and videos, and a service folder <code>.nasap</code> inside the folder you chose. It holds your albums, a trash (files are kept for 30 days), thumbnails, and smart-album settings, including the names of people you entered yourself and which photos they appear in.
+The NAS is yours and under your control. The developer has no access to it.</p>
+
+<h2>3. What is sent over the network</h2>
+<ul>
+  <li><b>To your NAS</b>, at the address you entered. Outside your home network the app connects only over HTTPS. Plain HTTP is allowed only for local network addresses.</li>
+  <li><b>Finding your NAS on the home network</b>, when you ask, via Bonjour and by checking the devices found. Nothing leaves your network.</li>
+  <li><b>Apple services</b>:
+    <ul>
+      <li>coordinates stored in a photo are sent to Apple’s geocoding service to show a city or place name;</li>
+      <li>Apple Maps loads a map when you open where a photo was taken;</li>
+      <li>if a photo is stored in iCloud Photos, iOS downloads the original from iCloud.</li>
+    </ul>
+    Apple processes this under its own <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>. None of it is sent to the developer.</li>
+  <li><b>Crash reports</b>, only if you turned on sharing analytics with app developers in iOS Settings. Apple collects them, and they do not contain your photos.</li>
+  <li><b>Notifications</b> are created on the iPhone itself, with no push servers.</li>
+  <li><b>Demo mode</b> runs entirely inside the app and uses no network.</li>
+</ul>
+
+<h2>4. What the app does not do</h2>
+<ul>
+  <li>It does not share or sell your data to the developer or anyone else.</li>
+  <li>It shows no ads, uses no analytics or third-party SDKs, and does not track you across other apps or websites.</li>
+  <li>It does not determine where your iPhone is. It only uses coordinates already stored in your photos.</li>
+</ul>
+
+<h2>5. Retention and deletion</h2>
+<ul>
+  <li>“Settings → Sign out” removes the password from the Keychain. Deleting the app removes its data from your iPhone. iOS may keep the Keychain entry, so sign out before you delete the app.</li>
+  <li>You delete files on the NAS yourself: in the app (through the trash) or with your NAS tools. Deleting the app leaves them on the NAS.</li>
+</ul>
+
+<h2>6. Your rights</h2>
+<p>The developer has no access to your photos, videos, credentials or any other information. It therefore does not process your personal data, including under the EU General Data Protection Regulation (GDPR) and Russian Federal Law No. 152-FZ “On Personal Data”.
+All the data stays under your control, and you can delete it as described in section 5. If you have questions, write to the address in section 1.</p>
+<p>If you enter names of other people in smart albums, that information is stored only on your iPhone and your NAS.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children and collects no information about them.</p>
+
+<h2>8. Changes to this policy</h2>
+<p>A new version is published on this page with a new date. Significant changes will also be mentioned in the App Store release notes.</p>
+
+<p class="date">NASap is not affiliated with any NAS manufacturer. Device and brand names belong to their owners.</p>
+</section>
+
+</main>
+</body>
+</html>
