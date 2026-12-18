@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>NASap — поддержка / Support</title>
+<style>
+  :root {
+    --bg: #fbfaff; --text: #1d1b26; --muted: #5d5a6b; --accent: #6a4fd8;
+    --card: #ffffff; --line: #e6e2f3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121018; --text: #ecebf3; --muted: #a9a5b8; --accent: #a993ff;
+      --card: #1b1824; --line: #2d2939;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { display: flex; gap: 16px; font-size: 15px; margin-bottom: 8px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.25; margin: 24px 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 8px; }
+  h3 { font-size: 16px; margin: 18px 0 6px; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  .summary {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 4px 18px; margin: 16px 0;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 8px; }
+  code { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<nav><a href="#ru">Русский</a><a href="#en">English</a></nav>
+
+<section id="ru" lang="ru">
+<h1>Поддержка NASap</h1>
+<p>NASap копирует фото и видео с iPhone на ваш домашний NAS по WebDAV.</p>
+
+<div class="summary">
+<p><b>Связаться с разработчиком</b></p>
+<p>Пишите на <a href="mailto:denisfunbek@gmail.com">denisfunbek@gmail.com</a>, обычно отвечаю в течение пары дней. Пожалуйста, укажите модель NAS, версию iOS и что именно не получается.</p>
+</div>
+
+<h2>Как подключить NAS</h2>
+<ul>
+  <li>Включите WebDAV в настройках NAS (обычно раздел «Файловые службы» или «Сетевые службы»). Лучше выбрать HTTPS.</li>
+  <li>В NASap нажмите «Найти NAS в сети» или впишите адрес вручную, например <code>https://192.168.1.50:5006</code>, затем логин и пароль пользователя NAS.</li>
+  <li>Если NAS использует самоподписанный сертификат, приложение запомнит его при первом входе.</li>
+</ul>
+
+<h2>Доступ вне дома</h2>
+<ul>
+  <li>Удобнее всего VPN, например Tailscale: установите его на NAS и iPhone и впишите адрес NAS (100.x.y.z) в «Настройки → Вне дома».</li>
+  <li>Вне домашней сети приложение подключается только по HTTPS.</li>
+</ul>
+
+<h2>Частые вопросы</h2>
+<ul>
+  <li><b>«NAS недоступен».</b> Проверьте, что телефон в той же Wi‑Fi‑сети, что и NAS, или что включён VPN. Кнопка «Проверить» повторяет поиск.</li>
+  <li><b>«Сертификат NAS изменился».</b> Если вы сами обновили сертификат на NAS, нажмите «Настройки → Забыть сертификат NAS».</li>
+  <li><b>Удалятся ли фото с iPhone?</b> Только по вашей команде «Освободить место» и только те, что уже лежат на NAS. Каждое удаление подтверждает iOS.</li>
+</ul>
+
+<p><a href="privacy.html">Политика конфиденциальности</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>NASap Support</h1>
+<p>NASap backs up photos and videos from iPhone to your home NAS over WebDAV. The app's interface is in Russian.</p>
+
+<div class="summary">
+<p><b>Contact the developer</b></p>
+<p>Email <a href="mailto:denisfunbek@gmail.com">denisfunbek@gmail.com</a>. I usually reply within a couple of days. Please include your NAS model, iOS version and what goes wrong.</p>
+</div>
+
+<h2>Connecting your NAS</h2>
+<ul>
+  <li>Turn on WebDAV in your NAS settings (usually under file or network services). HTTPS is recommended.</li>
+  <li>In NASap tap “Найти NAS в сети” (Find NAS on the network) or enter the address, for example <code>https://192.168.1.50:5006</code>, then your NAS user name and password.</li>
+  <li>If your NAS uses a self-signed certificate, the app remembers it on first sign-in.</li>
+</ul>
+
+<h2>Access away from home</h2>
+<ul>
+  <li>A VPN such as Tailscale is the easiest: install it on the NAS and iPhone and enter the NAS address (100.x.y.z) under Settings → “Вне дома” (Away from home).</li>
+  <li>Outside your home network the app connects over HTTPS only.</li>
+</ul>
+
+<h2>Common questions</h2>
+<ul>
+  <li><b>“NAS недоступен” (NAS unavailable).</b> Make sure the phone is on the same Wi‑Fi as the NAS, or that your VPN is on. “Проверить” (Check) retries.</li>
+  <li><b>“NAS certificate changed”.</b> If you renewed the certificate on your NAS yourself, use Settings → “Забыть сертификат NAS” (Forget NAS certificate).</li>
+  <li><b>Will photos be deleted from my iPhone?</b> Only when you use “Освободить место” (Free up space), and only photos already on the NAS. iOS confirms every deletion.</li>
+</ul>
+
+<p><a href="privacy.html">Privacy Policy</a></p>
+</section>
+
+</main>
+</body>
+</html>
